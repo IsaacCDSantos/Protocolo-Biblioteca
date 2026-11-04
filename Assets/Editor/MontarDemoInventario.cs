@@ -39,14 +39,12 @@ public static class MontarDemoInventario
             Undo.RegisterCreatedObjectUndo(raiz, "Criar livro na estante");
         }
 
-        // Limpa a versão anterior da demo (chave + porta)
+        // Limpa os objetos da versão anterior da demo (chave + porta)
         foreach (string antigo in new[] { "Chave da sala", "Porta trancada", "Tranca_Porta_BIA" })
         {
             Transform t = raiz.transform.Find(antigo);
             if (t != null) Undo.DestroyObjectImmediate(t.gameObject);
         }
-        if (AssetDatabase.IsValidFolder("Assets/Sprites/Inventario"))
-            AssetDatabase.DeleteAsset("Assets/Sprites/Inventario");
 
         // Livro: invisível, no mesmo ponto da estante (a própria estante é o visual)
         Transform existente = raiz.transform.Find("Livro na estante");

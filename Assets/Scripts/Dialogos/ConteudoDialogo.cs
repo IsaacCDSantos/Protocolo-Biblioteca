@@ -47,6 +47,7 @@ namespace ProtocoloBiblioteca.Dialogos
             Acordou = ConheceuBia = LeuAviso = false;
             Fragmentos = 0;
             Objetivo = "Procurar uma saída da biblioteca.";
+            ProtocoloBiblioteca.Itens.Inventario.Limpar();
         }
 
         // O sistema de puzzles do grupo pode chamar este método ao restaurar um registro.
