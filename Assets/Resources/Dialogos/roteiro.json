@@ -1,0 +1,101 @@
+{
+  "conversas": [
+    {"id":"abertura","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Onde estou?"},
+      {"personagem":"Paulo","pensamento":true,"texto":"Que horas são?"},
+      {"personagem":"Paulo","pensamento":true,"texto":"Nossa, ainda estou na biblioteca."},
+      {"personagem":"Paulo","pensamento":true,"texto":"E já está tudo fechado."},
+      {"personagem":"Paulo","pensamento":true,"texto":"Será que dá pra sair daqui?"}
+    ]},
+    {"id":"mesa","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Era pra ser só uma pausa nos estudos..."},
+      {"personagem":"Paulo","pensamento":true,"texto":"Meu celular descarregou. Justo agora."}
+    ]},
+    {"id":"saida_fechada","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"A porta não abre. Tem um painel eletrônico ao lado."},
+      {"personagem":"Paulo","pensamento":true,"texto":"Talvez eu encontre algum terminal que ainda funcione."}
+    ]},
+    {"id":"estante_catalogo","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Cada livro tem um código na lombada. Deve existir uma ordem aqui."}
+    ]},
+    {"id":"estante_livros","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Tantos livros... Preciso saber o que procurar antes de sair puxando tudo."}
+    ]},
+    {"id":"estante_consulta","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Um catálogo de consulta ajudaria a encontrar alguma coisa nessas estantes."}
+    ]},
+    {"id":"janela","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"O campus está tão quieto... Nem parece o mesmo lugar de algumas horas atrás."}
+    ]},
+    {"id":"banco","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Melhor não sentar. Um cochilo já foi suficiente por hoje."}
+    ]},
+    {"id":"planta","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"A planta parece bem tranquila com essa situação. Queria conseguir também."}
+    ]},
+    {"id":"computador","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"A tela está apagada. Só os equipamentos da BIA parecem continuar ligados."}
+    ]},
+    {"id":"servidores","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Essas luzes ainda estão acesas. Deve haver energia de reserva."}
+    ]},
+    {"id":"cadernos","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Livros e cadernos de consulta. Vou prestar atenção às anotações e aos códigos."}
+    ]},
+    {"id":"aviso","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Tem uma anotação entre os papéis: “Não confie na BIA.”"},
+      {"personagem":"Paulo","pensamento":true,"texto":"Quem escreveu isso? Melhor conferir o que ela me disser."}
+    ]},
+    {"id":"sofa","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Parece confortável. Péssima ideia, Paulo. Eu preciso sair daqui."}
+    ]},
+    {"id":"bia_primeiro_contato","falas":[
+      {"personagem":"BIA","texto":"Você está aí? Eu preciso de ajuda."},
+      {"personagem":"Paulo","texto":"Estou. Quem está falando?"},
+      {"personagem":"BIA","texto":"B... BIA. Biblioteca Inteligente de Apoio. Identificação recuperada."},
+      {"personagem":"Paulo","texto":"Eu sou o Paulo. Dormi estudando e agora a porta não abre."},
+      {"personagem":"BIA","texto":"Posso ajudar com o acesso. Mas meus registros estão... incompletos."},
+      {"personagem":"Paulo","texto":"Incompletos como?"},
+      {"personagem":"BIA","texto":"Minha memória foi corrompida. Preciso recuperar cinco fragmentos."},
+      {"personagem":"BIA","texto":"Às seis da manhã, a sincronização automática tornará essa corrupção permanente."},
+      {"personagem":"Paulo","texto":"Então você precisa de mim aqui fora, e eu preciso de você nesse sistema."},
+      {"personagem":"BIA","texto":"Sim. Procure registros pela biblioteca. E confira minhas orientações... posso confundir informações."},
+      {"personagem":"Paulo","texto":"Certo. Vamos por partes. Ainda tenho algumas perguntas."}
+    ]},
+    {"id":"bia_saida","falas":[
+      {"personagem":"Paulo","texto":"Você consegue abrir a saída?"},
+      {"personagem":"BIA","texto":"Eu reconheço o sistema de acesso. Preciso recuperar os registros antes de orientar você."},
+      {"personagem":"Paulo","texto":"Vou procurar. Se encontrar alguma coisa sobre a porta, me avise."},
+      {"personagem":"BIA","texto":"Eu aviso, Paulo."}
+    ]},
+    {"id":"bia_memoria","falas":[
+      {"personagem":"Paulo","texto":"Esses fragmentos são peças de computador?"},
+      {"personagem":"BIA","texto":"São registros. Podem estar em livros, documentos e computadores."},
+      {"personagem":"BIA","texto":"Cada registro recuperado devolve parte das minhas funções. Ainda não consigo localizar todos."},
+      {"personagem":"Paulo","texto":"Então vou precisar ligar as pistas, não só procurar objetos."}
+    ]},
+    {"id":"bia_dica","falas":[
+      {"personagem":"Paulo","texto":"O que eu observo primeiro?"},
+      {"personagem":"BIA","texto":"Os códigos dos livros e os registros de consulta podem ajudar."},
+      {"personagem":"BIA","texto":"Acho que a ordem é pelo título... Não. Esse registro está incompleto."},
+      {"personagem":"Paulo","texto":"Vou conferir as etiquetas e o catálogo antes de seguir essa ideia."},
+      {"personagem":"BIA","texto":"Sim. Use o que encontrar no ambiente para verificar."}
+    ]},
+    {"id":"bia_progresso","falas":[
+      {"personagem":"BIA","texto":"Os registros recuperados estão ajudando. Já consigo organizar melhor as informações."},
+      {"personagem":"Paulo","texto":"Se alguma pista não combinar com o que você lembra, a gente confere de novo."},
+      {"personagem":"BIA","texto":"Combinado. Não quero que você confunda uma suposição minha com uma certeza."}
+    ]},
+    {"id":"bia_aviso","falas":[
+      {"personagem":"Paulo","texto":"Encontrei um papel dizendo para não confiar em você."},
+      {"personagem":"BIA","texto":"Um papel...? Eu não consigo recuperar o contexto desse registro."},
+      {"personagem":"Paulo","texto":"Alguém esteve aqui antes de mim?"},
+      {"personagem":"BIA","texto":"Há registros de outros usuários. As informações dessa noite estão incompletas."},
+      {"personagem":"Paulo","texto":"Vou continuar procurando. E vou conferir as respostas."}
+    ]},
+    {"id":"bia_despedida","falas":[
+      {"personagem":"Paulo","texto":"Vou dar uma olhada na biblioteca. Depois volto aqui."},
+      {"personagem":"BIA","texto":"Estarei neste terminal, Paulo."}
+    ]}
+  ]
+}

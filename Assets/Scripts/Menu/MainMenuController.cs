@@ -126,6 +126,7 @@ namespace ProtocoloBiblioteca.Menu
         private IEnumerator LoadGame()
         {
             loading = true;
+            ProtocoloBiblioteca.Dialogos.EstadoNarrativo.NovaPartida();
             yield return Fade(0f, 1f);
 
             AsyncOperation op = SceneManager.LoadSceneAsync(gameSceneName);

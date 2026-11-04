@@ -110,11 +110,12 @@ namespace ProtocoloBiblioteca.Transicao
         public static void MostrarPrompt(MonoBehaviour dono, string texto, Transform alvo)
         {
             GerenciadorDeTransicao g = Garantir();
-            if (Ocupado) return;
+            if (Ocupado || ProtocoloBiblioteca.Dialogos.SistemaDialogo.Ocupado) return;
 
             g.donoDoPrompt = dono;
             g.alvoDoPrompt = alvo;
             g.promptTexto.text = texto.Replace("[E]", "<color=#7FD6FF>[E]</color>");
+            g.promptRect.sizeDelta = new Vector2(Mathf.Clamp(g.promptTexto.GetPreferredValues().x + 28f, 190f, 500f), 44f);
             g.promptObjeto.SetActive(true);
             g.PosicionarPrompt();
         }
@@ -134,6 +135,7 @@ namespace ProtocoloBiblioteca.Transicao
 
         private void LateUpdate()
         {
+            if (ProtocoloBiblioteca.Dialogos.SistemaDialogo.Ocupado) EsconderPromptInterno();
             PosicionarPrompt();
         }
 

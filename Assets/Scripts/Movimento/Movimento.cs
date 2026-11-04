@@ -25,6 +25,13 @@ public class Movimento : MonoBehaviour
 
     private void Update()
     {
+        if (ProtocoloBiblioteca.Dialogos.SistemaDialogo.Ocupado)
+        {
+            moveInput = Vector2.zero;
+            if (rb != null) rb.linearVelocity = Vector2.zero;
+            if (animator != null) animator.SetBool(movendoHash, false);
+            return;
+        }
         float moveX = 0f;
         float moveY = 0f;
 
@@ -72,6 +79,6 @@ public class Movimento : MonoBehaviour
     private void FixedUpdate() 
     {
         // Aplica a velocidade nos eixos X e Y simultaneamente
-        rb.linearVelocity = moveInput * velocidade; 
+        rb.linearVelocity = ProtocoloBiblioteca.Dialogos.SistemaDialogo.Ocupado ? Vector2.zero : moveInput * velocidade;
     }
 }

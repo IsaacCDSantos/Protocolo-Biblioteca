@@ -1,7 +1,4 @@
 using UnityEngine;
-#if ENABLE_INPUT_SYSTEM && !ENABLE_LEGACY_INPUT_MANAGER
-using UnityEngine.InputSystem;
-#endif
 
 namespace ProtocoloBiblioteca.Transicao
 {
@@ -22,6 +19,7 @@ namespace ProtocoloBiblioteca.Transicao
         [SerializeField] private string textoPrompt = "[E] Entrar";
 
         private Transform jogador;
+        public bool JogadorNaArea => jogador != null;
 
         private void Reset()
         {
@@ -58,8 +56,14 @@ namespace ProtocoloBiblioteca.Transicao
         private void Update()
         {
             if (jogador == null || GerenciadorDeTransicao.Ocupado) return;
+            if (ProtocoloBiblioteca.Dialogos.SistemaDialogo.Ocupado)
+            {
+                GerenciadorDeTransicao.EsconderPrompt(this);
+                return;
+            }
+            GerenciadorDeTransicao.MostrarPrompt(this, textoPrompt, jogador);
 
-            if (TeclaEPressionada())
+            if (ProtocoloBiblioteca.Dialogos.EntradaDialogo.ConsumirE())
             {
                 GerenciadorDeTransicao.IrParaCena(cenaDestino, idPontoDestino);
             }
@@ -72,13 +76,5 @@ namespace ProtocoloBiblioteca.Transicao
             GerenciadorDeTransicao.EsconderPrompt(this);
         }
 
-        private static bool TeclaEPressionada()
-        {
-#if ENABLE_INPUT_SYSTEM && !ENABLE_LEGACY_INPUT_MANAGER
-            return Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame;
-#else
-            return Input.GetKeyDown(KeyCode.E);
-#endif
-        }
     }
 }
