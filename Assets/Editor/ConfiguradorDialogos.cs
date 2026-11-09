@@ -16,7 +16,7 @@ public static class ConfiguradorDialogos
             if (SceneManager.GetSceneAt(i).isDirty)
                 throw new System.InvalidOperationException("Salve as cenas abertas antes de configurar os diálogos.");
 
-        string path = "Assets/Sprites/Personagem/PauloDormindo.png";
+        string path = "Assets/Sprites/Personagem/PauloDormindoCostas.png";
         TextureImporter importer = AssetImporter.GetAtPath(path) as TextureImporter;
         if (importer != null)
         {
@@ -34,14 +34,14 @@ public static class ConfiguradorDialogos
         AberturaBiblioteca abertura = raiz.GetComponent<AberturaBiblioteca>();
         if (abertura == null) abertura = raiz.AddComponent<AberturaBiblioteca>();
         abertura.poseDormindo = AssetDatabase.LoadAssetAtPath<Sprite>(path);
-        Ponto(raiz, "Mesa de estudos", "mesa", "Examinar mesa", 9.05f, 0.55f, 1.5f);
-        Ponto(raiz, "Saída principal", "saida_fechada", "Tentar abrir", 1.3f, 3.7f, 1.15f);
-        Ponto(raiz, "Estante do fundo", "estante_catalogo", "Examinar livros", 1.45f, 0.8f, 1.25f);
-        Ponto(raiz, "Estante central", "estante_livros", "Examinar livros", -1.3f, -0.15f, 1.2f);
-        Ponto(raiz, "Estante da frente", "estante_consulta", "Examinar livros", -4.05f, -1.2f, 1.2f);
-        Ponto(raiz, "Janelas", "janela", "Olhar lá fora", -6.4f, 3.3f, 1.3f);
-        Ponto(raiz, "Banco", "banco", "Examinar banco", -5.8f, 2.2f, 1.2f);
-        Ponto(raiz, "Planta", "planta", "Examinar planta", 1.85f, -1.8f, 1.1f);
+        Ponto(raiz, "Mesa de estudos", "mesa", "Examinar mesa", 7.9734f, -1.6242f, 1.5f);
+        Ponto(raiz, "Saída principal", "saida_fechada", "Tentar abrir", -5.1469f, 1.3904f, 0.85f);
+        Ponto(raiz, "Estante do fundo", "estante_catalogo", "Examinar livros", -0.7875f, -0.6275f, 1.25f);
+        Ponto(raiz, "Estante central", "estante_livros", "Examinar livros", -3.5578f, -1.5996f, 1.2f);
+        Ponto(raiz, "Estante da frente", "estante_consulta", "Examinar livros", -6.1594f, -2.7193f, 1.2f);
+        Ponto(raiz, "Janelas", "janela", "Olhar lá fora", -8.4094f, -0.6645f, 1.3f);
+        Ponto(raiz, "Banco", "banco", "Examinar banco", -7.6359f, -0.3814f, 1.2f);
+        Ponto(raiz, "Planta", "planta", "Examinar planta", 4.2188f, -2.8916f, 1.1f);
         EditorSceneManager.MarkSceneDirty(inicial);
         EditorSceneManager.SaveScene(inicial);
 

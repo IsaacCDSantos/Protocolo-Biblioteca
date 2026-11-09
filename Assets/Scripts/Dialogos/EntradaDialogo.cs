@@ -1,4 +1,5 @@
 using UnityEngine;
+using ProtocoloBiblioteca.Mapa;
 #if ENABLE_INPUT_SYSTEM && !ENABLE_LEGACY_INPUT_MANAGER
 using UnityEngine.InputSystem;
 #endif
@@ -15,7 +16,7 @@ namespace ProtocoloBiblioteca.Dialogos
 
         public static bool ConsumirE()
         {
-            if (frameConsumido == Time.frameCount) return false;
+            if (HUDMapa.Aberto || frameConsumido == Time.frameCount) return false;
 #if ENABLE_INPUT_SYSTEM && !ENABLE_LEGACY_INPUT_MANAGER
             bool apertou = Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame;
 #else

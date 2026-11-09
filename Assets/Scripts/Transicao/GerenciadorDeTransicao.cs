@@ -1,4 +1,6 @@
 using System.Collections;
+using ProtocoloBiblioteca.Dialogos;
+using ProtocoloBiblioteca.Mapa;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -110,7 +112,7 @@ namespace ProtocoloBiblioteca.Transicao
         public static void MostrarPrompt(MonoBehaviour dono, string texto, Transform alvo)
         {
             GerenciadorDeTransicao g = Garantir();
-            if (Ocupado || ProtocoloBiblioteca.Dialogos.SistemaDialogo.Ocupado) return;
+            if (Ocupado || SistemaDialogo.Ocupado || HUDMapa.Aberto) return;
 
             g.donoDoPrompt = dono;
             g.alvoDoPrompt = alvo;
@@ -135,7 +137,7 @@ namespace ProtocoloBiblioteca.Transicao
 
         private void LateUpdate()
         {
-            if (ProtocoloBiblioteca.Dialogos.SistemaDialogo.Ocupado) EsconderPromptInterno();
+            if (SistemaDialogo.Ocupado || HUDMapa.Aberto) EsconderPromptInterno();
             PosicionarPrompt();
         }
 

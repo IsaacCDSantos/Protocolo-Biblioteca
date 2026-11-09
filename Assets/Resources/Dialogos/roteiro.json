@@ -96,6 +96,18 @@
     {"id":"bia_despedida","falas":[
       {"personagem":"Paulo","texto":"Vou dar uma olhada na biblioteca. Depois volto aqui."},
       {"personagem":"BIA","texto":"Estarei neste terminal, Paulo."}
+    ]},
+    {"id":"consulta_terminal","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Os computadores estão desligados. Sem energia, não consigo consultar o catálogo."}
+    ]},
+    {"id":"acervo_estante_01","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"As etiquetas nas lombadas indicam a seção e a posição de cada livro."}
+    ]},
+    {"id":"acervo_estante_02","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Estante 02. Alguns exemplares ainda têm fichas antigas de empréstimo."}
+    ]},
+    {"id":"banheiro_espelho","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Só a luz de emergência acima da porta ficou acesa."}
     ]}
   ]
 }

@@ -1,4 +1,5 @@
 using System.Text;
+using ProtocoloBiblioteca.Mapa;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -82,7 +83,7 @@ namespace ProtocoloBiblioteca.Itens
 
         private void Update()
         {
-            if (temJogador && ApertouAbrir())
+            if (temJogador && !HUDMapa.Aberto && ApertouAbrir())
             {
                 aberto = !aberto;
                 AtualizarVisibilidade();

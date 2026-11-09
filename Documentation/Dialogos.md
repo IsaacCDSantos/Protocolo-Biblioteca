@@ -1,34 +1,40 @@
 # Diálogos de Protocolo Biblioteca
 
-Roteiro e guia de integração da abertura, das conversas com a BIA e dos pensamentos de Paulo Afonso nos dois cenários existentes. Conteúdo baseado no GDD e inspirado no storyboard revisado fornecidos pelo grupo.
+Guia da abertura, das conversas com a BIA e das interações nos espaços da biblioteca. Conteúdo baseado no GDD e inspirado no storyboard revisado fornecidos pelo grupo.
 
 ## Como experimentar
 
-Abra Assets/Scenes/MainMenu.unity no Unity, entre no modo Play e clique em Jogar. Paulo começa dormindo junto à mesa à direita, passa para a pose de pé e apresenta os cinco pensamentos da abertura. A transição visual do despertar é simples, com pose estática e pequeno movimento, sem uma animação quadro a quadro.
+Abra Assets/Scenes/MainMenu.unity no Unity, entre no modo Play e clique em Jogar. Paulo começa dormindo de costas na mesa com o livro aberto, à direita. A pose tem uma respiração suave antes de ele despertar, se afastar da cadeira e apresentar os cinco pensamentos da abertura.
 
 - WASD ou setas: movimentar Paulo.
+- M durante a exploração: abrir ou fechar o mapa do térreo. O círculo amarelo indica a sala atual.
 - E perto de objetos, terminais e portas: interagir.
 - E durante uma fala: revelar o texto inteiro; pressionar novamente: próxima fala.
-- Setas para cima e para baixo nas perguntas da BIA: selecionar; E: confirmar.
+- Setas para cima e para baixo nas perguntas da BIA: selecionar. E: confirmar.
 - Escolher “Vou explorar a biblioteca” encerra a conversa e devolve o movimento.
 
 A abertura só acontece uma vez por tentativa. Voltar da sala da BIA preserva a conversa inicial e as pistas lidas. Clicar em Jogar novamente inicia uma nova tentativa. O progresso narrativo é mantido apenas durante a partida atual, sem salvamento em disco.
 
-## Limites desta etapa
+## Espaços da biblioteca
 
-Há 21 sequências, 55 falas e 14 pontos de observação, além do terminal da BIA. As interações comentam o cenário e a anotação altera uma pergunta disponível. Os puzzles, a coleta dos cinco fragmentos, o relógio das 6h, o apagão e os finais ainda precisam dos sistemas correspondentes. As falas explicam esses elementos da história; conversar não concede fragmentos nem abre novas áreas.
+- A saída principal fica fechada na parede à esquerda da Área de Estudos, ao lado do banco com a janela de vidro.
+- A Sala de Consulta reúne os computadores usados para localizar exemplares. Os monitores estão desligados durante o apagão. A entrada fica no fundo da Área de Estudos, ao lado da porta da BIA. Na Consulta, a porta à esquerda do terminal volta à Área de Estudos, e a da direita leva ao Acervo Geral.
+- O Acervo Geral abriga estantes numeradas e um canto de leitura. Sua porta volta à Sala de Consulta.
+- O Banheiro é uma área de serviço do térreo. A porta com o pictograma fica no fundo à direita, perto das mesas de estudos.
+- As portas desses espaços funcionam com E. Os pontos de interesse descrevem o ambiente. As áreas sólidas dos móveis ficam em prefabs de cenário separados dos fundos, em Assets/Prefabs/Cenario.
+- Os fundos com iluminação de emergência ficam em Assets/Sprites com o sufixo _Apagao.
 
 A revelação sobre a saída e o Arquivo Zero foi reservada para a continuação. O storyboard é uma referência visual; o GDD atual orienta os fatos da história, inclusive a presença da equipe de segurança no desfecho.
 
 ## Como editar e integrar
 
-Edite as falas em Assets/Resources/Dialogos/roteiro.json, mantendo os identificadores id. Cada fala aceita personagem, texto e pensamento. O texto é simples, sem marcação de formatação. Este documento registra a versão entregue; mudanças posteriores no JSON devem ser refletidas nele.
+Edite as falas em Assets/Resources/Dialogos/roteiro.json, mantendo os identificadores id. Cada fala aceita personagem, texto e pensamento. O texto é simples, sem marcação de formatação. O roteiro abaixo registra as falas da entrega original. O JSON é a referência para as revisões e falas das novas salas.
 
 Nas cenas, DialogosDaCena contém o sistema e os pontos de interesse. Cada InteracaoNarrativa permite ajustar a posição, o alcance, o rótulo e o identificador da conversa pelo Inspector. Os pontos usam proximidade, aproveitando os objetos desenhados nos fundos. O terminal da BIA fica na bancada de telas azuis, aproximando-se pela direita da porta de retorno.
 
-Em SistemaDialogo, Caracteres Por Segundo ajusta a velocidade do texto; zero mostra a fala completa. AberturaBiblioteca expõe a pose dormindo e as posições sentado e em pé. O sprite da abertura está em Assets/Sprites/Personagem/PauloDormindo.png, com óculos redondos e chinelos azuis, preservando os sprites originais.
+Em SistemaDialogo, Caracteres Por Segundo ajusta a velocidade do texto. Zero mostra a fala completa. AberturaBiblioteca expõe a pose dormindo e as posições sentado e em pé. A pose de costas está em Assets/Sprites/Personagem/PauloDormindoCostas.png.
 
-O sistema de puzzles pode chamar EstadoNarrativo.DefinirFragmentos(quantidade), entre zero e cinco, para alterar a orientação da BIA quando já houver recuperação. Esse método não substitui o sistema de coleta. EstadoNarrativo.NovaPartida() limpa a tentativa. As transições existentes continuam responsáveis pelas portas e pelo fade.
+EstadoNarrativo.DefinirFragmentos(quantidade) fica disponível à integração dos enigmas. EstadoNarrativo.NovaPartida() limpa o progresso da tentativa.
 
 Tools > Protocolo Biblioteca > Configurar diálogos nas cenas refaz as ligações nas duas cenas, sem duplicar os pontos. Salve qualquer edição aberta antes de usar. As posições de pontos já existentes são preservadas; rótulos, alcance e identificadores voltam aos valores do configurador.
 

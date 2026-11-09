@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6475509864475505109
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1669572064024793779}
+  - component: {fileID: 9222000739857605091}
+  m_Layer: 0
+  m_Name: VasosDaSala
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1669572064024793779
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6475509864475505109}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.93113846, y: 0.48164064, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!60 &9222000739857605091
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6475509864475505109}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: -11.135826, y: 0.83320314}
+      - {x: -10.573326, y: 1.0546875}
+      - {x: -10.263951, y: 0.9070313}
+      - {x: -10.306138, y: 0.6117188}
+      - {x: -10.671763, y: 0.40253907}
+      - {x: -11.135826, y: 0.5625}
+    - - {x: -3.682701, y: 3.0357423}
+      - {x: -3.148326, y: 3.2695312}
+      - {x: -2.8248885, y: 3.084961}
+      - {x: -2.8811386, y: 2.7773438}
+      - {x: -3.260826, y: 2.5927734}
+      - {x: -3.6686385, y: 2.765039}
+    - - {x: 1.3094866, y: 4.266211}
+      - {x: 1.7735491, y: 4.4507813}
+      - {x: 2.0969865, y: 4.2539062}
+      - {x: 2.054799, y: 3.9955077}
+      - {x: 1.7594867, y: 3.8109374}
+      - {x: 1.3657365, y: 3.9585938}
+    - - {x: 8.439175, y: 1.6699219}
+      - {x: 8.959487, y: 1.903711}
+      - {x: 9.311049, y: 1.6822267}
+      - {x: 9.296987, y: 1.4115235}
+      - {x: 8.931362, y: 1.2761719}
+      - {x: 8.439175, y: 1.4484376}
+    - - {x: 3.2501116, y: -1.6277345}
+      - {x: 3.798549, y: -1.3939453}
+      - {x: 4.0516744, y: -1.603125}
+      - {x: 4.0235496, y: -1.9353517}
+      - {x: 3.6719868, y: -2.1076174}
+      - {x: 3.2501116, y: -1.923047}
+    - - {x: 0.7047991, y: -3.0058594}
+      - {x: 1.2110491, y: -2.7720704}
+      - {x: 1.6329241, y: -2.9566407}
+      - {x: 1.6188617, y: -3.3134766}
+      - {x: 1.2110491, y: -3.5226564}
+      - {x: 0.7610491, y: -3.350391}
+    - - {x: -2.079576, y: -4.2855473}
+      - {x: -1.4608259, y: -4.0271487}
+      - {x: -1.1092634, y: -4.2609377}
+      - {x: -1.123326, y: -4.568555}
+      - {x: -1.5733259, y: -4.7777348}
+      - {x: -2.023326, y: -4.5931644}
+  m_UseDelaunayMesh: 1

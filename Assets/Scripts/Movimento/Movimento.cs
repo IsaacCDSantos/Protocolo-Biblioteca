@@ -1,4 +1,6 @@
 using UnityEngine;
+using ProtocoloBiblioteca.Dialogos;
+using ProtocoloBiblioteca.Mapa;
 #if ENABLE_INPUT_SYSTEM && !ENABLE_LEGACY_INPUT_MANAGER
 using UnityEngine.InputSystem;
 #endif
@@ -25,7 +27,7 @@ public class Movimento : MonoBehaviour
 
     private void Update()
     {
-        if (ProtocoloBiblioteca.Dialogos.SistemaDialogo.Ocupado)
+        if (SistemaDialogo.Ocupado || HUDMapa.Aberto)
         {
             moveInput = Vector2.zero;
             if (rb != null) rb.linearVelocity = Vector2.zero;
@@ -79,6 +81,6 @@ public class Movimento : MonoBehaviour
     private void FixedUpdate() 
     {
         // Aplica a velocidade nos eixos X e Y simultaneamente
-        rb.linearVelocity = ProtocoloBiblioteca.Dialogos.SistemaDialogo.Ocupado ? Vector2.zero : moveInput * velocidade;
+        rb.linearVelocity = SistemaDialogo.Ocupado || HUDMapa.Aberto ? Vector2.zero : moveInput * velocidade;
     }
 }
