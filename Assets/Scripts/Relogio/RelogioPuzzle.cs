@@ -81,6 +81,7 @@ public class RelogioPuzzle : MonoBehaviour
     private bool _fragmentoColetado;
     private int _tentativas;
     private bool _seguindoTempo;
+    private int _ultimoMinutoTocado = -1;
     private bool _pausouTempo;
     private float _angHora;
     private float _angMin;
@@ -215,7 +216,7 @@ public class RelogioPuzzle : MonoBehaviour
 
         _minuto = novoMinuto;
         AtualizarPonteiros();
-        Tocar(somTique);
+        // sem som de tique durante o puzzle: o tique só começa depois de resolvido (ver SeguirTempo)
     }
 
     private void AtualizarPonteiros()
@@ -248,6 +249,12 @@ public class RelogioPuzzle : MonoBehaviour
         if (tempo == null) return;
 
         int minutosDoDia = tempo.MinutosDoDia;            // inteiro: o ponteiro "bate" a cada minuto do jogo
+
+        if (minutosDoDia != _ultimoMinutoTocado)          // som de tique a cada minuto do jogo
+        {
+            if (_ultimoMinutoTocado >= 0) Tocar(somTique);
+            _ultimoMinutoTocado = minutosDoDia;
+        }
         float alvoHora = (minutosDoDia % 720) * 0.5f;
         float alvoMin = (minutosDoDia % 60) * 6f;
 

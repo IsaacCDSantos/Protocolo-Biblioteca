@@ -466,7 +466,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5684917178056744654}
   - component: {fileID: 5069577721271811205}
-  - component: {fileID: 7733039122775047864}
+  - component: {fileID: 2530428713968649027}
   m_Layer: 0
   m_Name: Relogio
   m_TagString: Untagged
@@ -590,7 +590,7 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
---- !u!114 &7733039122775047864
+--- !u!114 &2530428713968649027
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -599,7 +599,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 8503909643460801697}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b8baccf9d23fd9d47aaf91e39f0e79a7, type: 3}
+  m_Script: {fileID: 11500000, guid: 4d2acc6587ea6d54fa1d7f5bc73c8259, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RelogioPuzzle
   ponteiroHora: {fileID: 3586670234226256563}
