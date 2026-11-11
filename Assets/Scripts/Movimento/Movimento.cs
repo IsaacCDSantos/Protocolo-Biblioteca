@@ -21,6 +21,12 @@ public class Movimento : MonoBehaviour
     private void Awake() 
     {
         rb = GetComponent<Rigidbody2D>(); 
+        if (rb != null)
+        {
+            rb.collisionDetectionMode = CollisionDetectionMode2D.Continuous;
+            rb.interpolation = RigidbodyInterpolation2D.Interpolate;
+            rb.constraints |= RigidbodyConstraints2D.FreezeRotation;
+        }
         animator = GetComponent<Animator>();
         spriteRenderer = GetComponent<SpriteRenderer>();
     }
@@ -81,6 +87,7 @@ public class Movimento : MonoBehaviour
     private void FixedUpdate() 
     {
         // Aplica a velocidade nos eixos X e Y simultaneamente
+        if (rb == null) return;
         rb.linearVelocity = SistemaDialogo.Ocupado || HUDMapa.Aberto ? Vector2.zero : moveInput * velocidade;
     }
 }
