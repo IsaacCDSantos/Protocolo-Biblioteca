@@ -364,7 +364,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
   m_UsePipelineSettings: 1
   m_AdditionalLightsShadowResolutionTier: 2
@@ -393,6 +393,14 @@ GameObject:
   m_Component:
   - component: {fileID: 3001}
   - component: {fileID: 3002}
+  - component: {fileID: 3008}
+  - component: {fileID: 3007}
+  - component: {fileID: 3006}
+  - component: {fileID: 3005}
+  - component: {fileID: 3004}
+  - component: {fileID: 3003}
+  - component: {fileID: 3010}
+  - component: {fileID: 3009}
   m_Layer: 0
   m_Name: Fundo_SalaBIA
   m_TagString: Untagged
@@ -409,7 +417,7 @@ Transform:
   m_GameObject: {fileID: 3000}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -0.64, y: 0.4, z: 0}
   m_LocalScale: {x: 0.97656, y: 0.97656, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -474,6 +482,495 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!61 &3003
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 6, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 15.36, y: 10.24}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.5, y: 8}
+  m_EdgeRadius: 0
+--- !u!61 &3004
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 4.4}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 15.36, y: 10.24}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 9.5, y: 0.5}
+  m_EdgeRadius: 0
+--- !u!61 &3005
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 3.2, y: -3.1}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 15.36, y: 10.24}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 3, y: 0.7}
+  m_EdgeRadius: 0
+--- !u!61 &3006
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 2.8, y: 1.4}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 15.36, y: 10.24}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.7, y: 0.7}
+  m_EdgeRadius: 0
+--- !u!61 &3007
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -5.8, y: -1.2}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 15.36, y: 10.24}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.8, y: 2.8}
+  m_EdgeRadius: 0
+--- !u!61 &3008
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -1.6, y: -3.1}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 15.36, y: 10.24}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 7, y: 0.7}
+  m_EdgeRadius: 0
+--- !u!60 &3009
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 15.36, y: 10.24}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: -4.290284, y: 1.1598711}
+      - {x: -1.4317412, y: 1.596843}
+      - {x: 0.06842153, y: 2.4627743}
+      - {x: 0.2609927, y: 1.8860943}
+      - {x: -1.298381, y: 1.0692921}
+      - {x: -2.8186984, y: 0.7961992}
+      - {x: -3.6579518, y: 1.2064625}
+      - {x: -3.673111, y: 0.59522647}
+      - {x: -4.276945, y: 0.42307234}
+    - - {x: 0.5268749, y: 2.3409631}
+      - {x: 2.54, y: 1.52}
+      - {x: 2.5272136, y: 0.9234374}
+      - {x: 0.48851553, y: 1.7444012}
+    - - {x: 2.74, y: 1.15}
+      - {x: 3.609561, y: 1.384825}
+      - {x: 4.4328985, y: 1.1623051}
+      - {x: 3.4274998, y: 1.0699592}
+      - {x: 3.1915455, y: 0.57231176}
+      - {x: 2.876459, y: 0.73729247}
+    - - {x: -2.17, y: -0.4}
+      - {x: -1.24, y: 0.04}
+      - {x: -0.44, y: 0.33}
+      - {x: 0.39, y: 0.52}
+      - {x: 1.72, y: 0.1}
+      - {x: 1.65, y: -0.39}
+      - {x: 1.6573741, y: -0.746519}
+      - {x: 1.4546211, y: -0.9114554}
+      - {x: 0.90126455, y: -0.52271634}
+      - {x: 0.29696172, y: -0.7971195}
+      - {x: 0.3110034, y: -1.1616268}
+      - {x: 0, y: -1.64}
+      - {x: -0.57898724, y: -1.3078473}
+      - {x: -0.92841715, y: -1.4742086}
+      - {x: -1.53, y: -1.28}
+      - {x: -2.16, y: -0.98}
+    - - {x: 3.59, y: 0.63}
+      - {x: 4.5426016, y: 1.1639932}
+      - {x: 5.390418, y: 1.8772529}
+      - {x: 7.034087, y: 0.756388}
+      - {x: 5.9041276, y: 0.8393793}
+      - {x: 6.3741283, y: 0.5181544}
+      - {x: 6.4884224, y: 0.27978534}
+      - {x: 6.381478, y: -0.15412882}
+      - {x: 6.076888, y: -0.38012898}
+      - {x: 5.5425634, y: -0.22101657}
+      - {x: 5.46, y: -0.45}
+      - {x: 4.92, y: -0.55}
+      - {x: 4.45, y: -0.38}
+      - {x: 3.98, y: -0.42}
+      - {x: 3.62, y: -0.2}
+    - - {x: 3.5837958, y: -0.40902007}
+      - {x: 3.57, y: -0.14}
+      - {x: 4.5, y: -0.05}
+      - {x: 5.43, y: -0.31}
+      - {x: 5.35, y: -0.66}
+      - {x: 4.7, y: -0.82}
+      - {x: 3.693402, y: -0.37959677}
+    - - {x: 6.32, y: 0.07}
+      - {x: 7.4152117, y: 0.16700104}
+      - {x: 7.401809, y: -0.9546119}
+      - {x: 7.132632, y: -0.5245764}
+      - {x: 6.2678123, y: -0.43620533}
+    - - {x: -7.56, y: -0.92}
+      - {x: -7.2, y: -0.66}
+      - {x: -4.24, y: -1.78}
+      - {x: -4, y: -2.07}
+      - {x: -4.24, y: -2.5}
+      - {x: -7.52, y: -1.42}
+    - - {x: -5.25, y: -1.89}
+      - {x: -4.17, y: -2.2}
+      - {x: -3.08, y: -2.73}
+      - {x: -3.06, y: -3.12}
+      - {x: -3.82, y: -3.37}
+      - {x: -5.25, y: -2.77}
+    - - {x: -3.97, y: -2.72}
+      - {x: -3.19, y: -2.62}
+      - {x: -3.06, y: -3.38}
+      - {x: -3.9, y: -3.55}
+    - - {x: -2.15, y: -3.38}
+      - {x: -1.64, y: -3.16}
+      - {x: -0.51, y: -3.66}
+      - {x: -0.42, y: -4.01}
+      - {x: -0.79, y: -4.33}
+      - {x: -2.01, y: -3.99}
+    - - {x: -7.19, y: -0.17}
+      - {x: -6.77, y: -0.23}
+      - {x: -6.72, y: -0.64}
+      - {x: -7.15, y: -0.6}
+    - - {x: -2.58, y: -3.56}
+      - {x: -2.08, y: -3.61}
+      - {x: -2.03, y: -4.13}
+      - {x: -2.53, y: -4.04}
+    - - {x: -7.68, y: 5.12}
+      - {x: 0.12, y: 5.12}
+      - {x: 0.12, y: 3.07}
+      - {x: -1.18, y: 2.82}
+      - {x: -3.18, y: 2.17}
+      - {x: -4.33, y: 1.5968134}
+      - {x: -4.33, y: 0.42}
+      - {x: -5.4100013, y: 0.075823545}
+      - {x: -4.4455757, y: 2.3957787}
+      - {x: -5.378008, y: 2.0117946}
+      - {x: -5.3855853, y: 0.2635694}
+      - {x: -7.5584116, y: -0.84044194}
+    - - {x: 0.12, y: 5.12}
+      - {x: 7.67, y: 5.12}
+      - {x: 7.67, y: 0.47}
+      - {x: 6.82, y: 0.67}
+      - {x: 5.32, y: 1.17}
+      - {x: 5.0193, y: 1.2535279}
+      - {x: 3.52, y: 1.67}
+      - {x: 2.32, y: 2.12}
+      - {x: 0.82, y: 2.67}
+      - {x: 0.12, y: 3.07}
+  m_UseDelaunayMesh: 1
+--- !u!68 &3010
+EdgeCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_EdgeRadius: 0
+  m_Points:
+  - {x: -7.4, y: 0.5}
+  - {x: -0.2, y: 2.35}
+  - {x: 7.4, y: 0.5}
+  - {x: 7.4, y: -1.5}
+  - {x: 0.51795447, y: -4.8180943}
+  - {x: 0.15579227, y: -4.7711945}
+  - {x: 0.14007309, y: -4.5752726}
+  - {x: 0.13547748, y: -4.009276}
+  - {x: -0.27351764, y: -3.814277}
+  - {x: -7.4, y: -1.5}
+  - {x: -7.4, y: 0.5}
+  m_AdjacentStartPoint: {x: 0, y: 0}
+  m_AdjacentEndPoint: {x: 0, y: 0}
+  m_UseAdjacentStartPoint: 0
+  m_UseAdjacentEndPoint: 0
 --- !u!1 &5000
 GameObject:
   m_ObjectHideFlags: 0
@@ -501,7 +998,7 @@ Transform:
   m_GameObject: {fileID: 5000}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.45, y: -0.25, z: 0}
+  m_LocalPosition: {x: -5.2, y: 0.8, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -551,7 +1048,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.2, y: 1}
+  m_Size: {x: 1.2, y: 0.8}
   m_EdgeRadius: 0
 --- !u!114 &5003
 MonoBehaviour:
@@ -683,8 +1180,8 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0074618342, y: -0.006662437}
-  m_Radius: 0.5417251
+  m_Offset: {x: 0, y: -0.36}
+  m_Radius: 0.16
 --- !u!50 &7003
 Rigidbody2D:
   serializedVersion: 5
@@ -816,6 +1313,7 @@ GameObject:
   m_Component:
   - component: {fileID: 196603160}
   - component: {fileID: 196603161}
+  - component: {fileID: 196603162}
   m_Layer: 0
   m_Name: Servidores
   m_TagString: Untagged
@@ -848,12 +1346,58 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 485b19f1b46125142aabda8d486ec8a6, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProtocoloBiblioteca.Dialogos.InteracaoNarrativa
   conversaId: servidores
   rotulo: Examinar servidores
-  alcance: 1.3
+  alcance: 2.4
   terminalBia: 0
+--- !u!61 &196603162
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 196603159}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -0.48, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1.55, y: 0.62}
+  m_EdgeRadius: 0
 --- !u!1 &303596078
 GameObject:
   m_ObjectHideFlags: 0
@@ -864,6 +1408,7 @@ GameObject:
   m_Component:
   - component: {fileID: 303596079}
   - component: {fileID: 303596080}
+  - component: {fileID: 303596081}
   m_Layer: 0
   m_Name: Terminal BIA
   m_TagString: Untagged
@@ -896,12 +1441,58 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 485b19f1b46125142aabda8d486ec8a6, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProtocoloBiblioteca.Dialogos.InteracaoNarrativa
-  conversaId:
+  conversaId: 
   rotulo: Conversar com BIA
   alcance: 1.65
   terminalBia: 1
+--- !u!61 &303596081
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 303596078}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 0.6}
+  m_EdgeRadius: 0
 --- !u!1 &653466802
 GameObject:
   m_ObjectHideFlags: 0
@@ -944,7 +1535,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 485b19f1b46125142aabda8d486ec8a6, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProtocoloBiblioteca.Dialogos.InteracaoNarrativa
   conversaId: aviso
   rotulo: "Ler anota\xE7\xE3o"
@@ -960,6 +1551,7 @@ GameObject:
   m_Component:
   - component: {fileID: 734431451}
   - component: {fileID: 734431452}
+  - component: {fileID: 734431453}
   m_Layer: 0
   m_Name: Computador desligado
   m_TagString: Untagged
@@ -992,12 +1584,58 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 485b19f1b46125142aabda8d486ec8a6, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProtocoloBiblioteca.Dialogos.InteracaoNarrativa
   conversaId: computador
   rotulo: Examinar computador
   alcance: 1.2
   terminalBia: 0
+--- !u!61 &734431453
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 734431450}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 0.6}
+  m_EdgeRadius: 0
 --- !u!1 &738900571
 GameObject:
   m_ObjectHideFlags: 0
@@ -1008,6 +1646,7 @@ GameObject:
   m_Component:
   - component: {fileID: 738900572}
   - component: {fileID: 738900573}
+  - component: {fileID: 738900574}
   m_Layer: 0
   m_Name: "Sof\xE1"
   m_TagString: Untagged
@@ -1040,12 +1679,58 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 485b19f1b46125142aabda8d486ec8a6, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProtocoloBiblioteca.Dialogos.InteracaoNarrativa
   conversaId: sofa
   rotulo: "Examinar sof\xE1"
   alcance: 1.35
   terminalBia: 0
+--- !u!61 &738900574
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 738900571}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 0.6}
+  m_EdgeRadius: 0
 --- !u!1 &1378142355
 GameObject:
   m_ObjectHideFlags: 0
@@ -1056,6 +1741,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1378142356}
   - component: {fileID: 1378142357}
+  - component: {fileID: 1378142358}
   m_Layer: 0
   m_Name: Janela da sala
   m_TagString: Untagged
@@ -1088,12 +1774,58 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 485b19f1b46125142aabda8d486ec8a6, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProtocoloBiblioteca.Dialogos.InteracaoNarrativa
   conversaId: janela
   rotulo: "Olhar l\xE1 fora"
   alcance: 1.2
   terminalBia: 0
+--- !u!61 &1378142358
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1378142355}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
 --- !u!1 &1599257953
 GameObject:
   m_ObjectHideFlags: 0
@@ -1104,6 +1836,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1599257954}
   - component: {fileID: 1599257955}
+  - component: {fileID: 1599257956}
   m_Layer: 0
   m_Name: Mesa central
   m_TagString: Untagged
@@ -1136,12 +1869,58 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 485b19f1b46125142aabda8d486ec8a6, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProtocoloBiblioteca.Dialogos.InteracaoNarrativa
   conversaId: cadernos
   rotulo: Examinar cadernos
   alcance: 1.2
   terminalBia: 0
+--- !u!61 &1599257956
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1599257953}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.5, y: 0.55}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1.8, y: 1}
+  m_EdgeRadius: 0
 --- !u!1 &1786336542
 GameObject:
   m_ObjectHideFlags: 0
@@ -1169,7 +1948,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b334e27c70db0694b9dfcd01736c17a7, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProtocoloBiblioteca.Dialogos.SistemaDialogo
   roteiroArquivo: {fileID: 0}
   caracteresPorSegundo: 35
