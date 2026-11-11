@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.SceneManagement;
 
 /// <summary>
 /// Controla o tempo do jogo (Protocolo: Biblioteca).
@@ -45,6 +46,12 @@ public class TempoDoJogo : MonoBehaviour
 
     /// <summary>Horário atual do jogo em minutos desde 0h00 (0 a 1439).</summary>
     public int MinutosDoDia => Mathf.FloorToInt((_inicioMin + _decorridos) % 1440f);
+    /// <summary>Horário do jogo em minutos com fração (para os ponteiros girarem de forma contínua).</summary>
+    public float MinutosDoDiaExatos => (_inicioMin + _decorridos) % 1440f;
+
+    /// <summary>Horário exato atual do jogo (0 se não houver TempoDoJogo na cena).</summary>
+    public static float HorarioExato => Instancia != null ? Instancia.MinutosDoDiaExatos : 0f;
+
     public int HoraAtual => MinutosDoDia / 60;
     public int MinutoAtual => MinutosDoDia % 60;
 
@@ -65,6 +72,9 @@ public class TempoDoJogo : MonoBehaviour
     {
         if (Instancia != null && Instancia != this) { Destroy(gameObject); return; }
         Instancia = this;
+        // O relógio do jogo atravessa as trocas de cena (biblioteca <-> SalaBIA) sem reiniciar.
+        if (transform.parent == null) DontDestroyOnLoad(gameObject);
+        SceneManager.sceneLoaded += AoCarregarCena;
 
         _inicioMin = horaInicial * 60 + minutoInicial;
         int limiteMin = horaLimite * 60 + minutoLimite;
@@ -76,7 +86,17 @@ public class TempoDoJogo : MonoBehaviour
 
     private void OnDestroy()
     {
-        if (Instancia == this) Instancia = null;
+        if (Instancia == this)
+        {
+            Instancia = null;
+            SceneManager.sceneLoaded -= AoCarregarCena;
+        }
+    }
+
+    // Voltar ao menu encerra a partida: o próximo "Jogar" cria um tempo novo.
+    private void AoCarregarCena(Scene cena, LoadSceneMode modo)
+    {
+        if (cena.name == "MainMenu") Destroy(gameObject);
     }
 
     private void Update()

@@ -15,6 +15,8 @@ namespace ProtocoloBiblioteca.Dialogos
 
         public void Interagir(SistemaDialogo sistema)
         {
+            RelogioVisao relogio = GetComponent<RelogioVisao>();
+            if (relogio != null) { relogio.Entrar(); return; }
             if (terminalBia) { sistema.ConversarComBia(transform); return; }
             sistema.Iniciar(conversaId, transform, () =>
             {
