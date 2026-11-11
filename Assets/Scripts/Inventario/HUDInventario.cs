@@ -83,7 +83,8 @@ namespace ProtocoloBiblioteca.Itens
 
         private void Update()
         {
-            if (temJogador && !HUDMapa.Aberto && ApertouAbrir())
+            // Com terminal/câmera dos puzzles abertos, I e Tab são letras digitadas, não atalhos.
+            if (temJogador && !HUDMapa.Aberto && !ProtocoloBiblioteca.Puzzles.EstadoPuzzles.TelaAberta && ApertouAbrir())
             {
                 aberto = !aberto;
                 AtualizarVisibilidade();
