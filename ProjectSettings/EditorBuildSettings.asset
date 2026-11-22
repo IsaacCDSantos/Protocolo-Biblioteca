@@ -23,6 +23,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Banheiro.unity
     guid: 4afed0ad0d0b6ae4f82a49a861588fba
+  - enabled: 1
+    path: Assets/Scenes/CentralEletrica.unity
+    guid: c4d7a1e95b3f4082a6e0d19f7b5c3a28
+  - enabled: 1
+    path: Assets/Scenes/SalaArquivo0.unity
+    guid: e91b6f30d8a24c57b4f2a07c1d9e6b53
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
