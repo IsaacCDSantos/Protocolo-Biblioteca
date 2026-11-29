@@ -710,6 +710,8 @@ GameObject:
   m_Component:
   - component: {fileID: 9100002}
   - component: {fileID: 9100003}
+  - component: {fileID: 9100004}
+  - component: {fileID: 9100005}
   m_Layer: 0
   m_Name: SalaArquivo0_Fundo
   m_TagString: Untagged
@@ -717,6 +719,21 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!4 &9100002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9100001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.1666667, y: 1.1666667, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &9100003
 SpriteRenderer:
   serializedVersion: 2
@@ -776,21 +793,127 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!4 &9100002
-Transform:
+--- !u!114 &9100004
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9100001}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.0, w: 1.0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.1666667, y: 1.1666667, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7ed1b12ce51919498dd444ab7e0cfb6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProtocoloBiblioteca.Cenario.OclusaoEstantes
+  pesDoPaulo: {fileID: 7002}
+  estantes:
+  - silhueta:
+    - {x: 322, y: 505}
+    - {x: 372, y: 483}
+    - {x: 640, y: 620}
+    - {x: 640, y: 765}
+    - {x: 582, y: 785}
+    - {x: 322, y: 655}
+    inicioDaBase: {x: 327, y: 650}
+    fimDaBase: {x: 580, y: 780}
+  - silhueta:
+    - {x: 422, y: 452}
+    - {x: 477, y: 428}
+    - {x: 785, y: 585}
+    - {x: 785, y: 725}
+    - {x: 722, y: 745}
+    - {x: 422, y: 595}
+    inicioDaBase: {x: 427, y: 590}
+    fimDaBase: {x: 720, y: 740}
+  - silhueta:
+    - {x: 662, y: 391}
+    - {x: 1012, y: 387}
+    - {x: 1045, y: 396}
+    - {x: 1045, y: 480}
+    - {x: 797, y: 545}
+    - {x: 662, y: 492}
+    inicioDaBase: {x: 668, y: 488}
+    fimDaBase: {x: 1043, y: 478}
+  - silhueta:
+    - {x: 799, y: 340}
+    - {x: 867, y: 321}
+    - {x: 869, y: 385}
+    - {x: 801, y: 393}
+    inicioDaBase: {x: 668, y: 488}
+    fimDaBase: {x: 1043, y: 478}
+  - silhueta:
+    - {x: 870, y: 341}
+    - {x: 897, y: 336}
+    - {x: 926, y: 347}
+    - {x: 926, y: 380}
+    - {x: 871, y: 372}
+    inicioDaBase: {x: 668, y: 488}
+    fimDaBase: {x: 1043, y: 478}
+  - silhueta:
+    - {x: 933, y: 320}
+    - {x: 955, y: 318}
+    - {x: 968, y: 345}
+    - {x: 966, y: 393}
+    - {x: 940, y: 393}
+    inicioDaBase: {x: 668, y: 488}
+    fimDaBase: {x: 1043, y: 478}
+  - silhueta:
+    - {x: 1008, y: 621}
+    - {x: 1320, y: 564}
+    - {x: 1323, y: 662}
+    - {x: 1097, y: 748}
+    - {x: 1010, y: 717}
+    inicioDaBase: {x: 1013, y: 714}
+    fimDaBase: {x: 1318, y: 650}
+  - silhueta:
+    - {x: 1164, y: 543}
+    - {x: 1214, y: 526}
+    - {x: 1216, y: 575}
+    - {x: 1205, y: 590}
+    - {x: 1166, y: 586}
+    inicioDaBase: {x: 1013, y: 714}
+    fimDaBase: {x: 1318, y: 650}
+  - silhueta:
+    - {x: 1217, y: 522}
+    - {x: 1253, y: 515}
+    - {x: 1297, y: 540}
+    - {x: 1297, y: 580}
+    - {x: 1240, y: 586}
+    - {x: 1217, y: 560}
+    inicioDaBase: {x: 1013, y: 714}
+    fimDaBase: {x: 1318, y: 650}
+  - silhueta:
+    - {x: 737, y: 650}
+    - {x: 797, y: 628}
+    - {x: 852, y: 668}
+    - {x: 852, y: 765}
+    - {x: 790, y: 780}
+    - {x: 737, y: 752}
+    inicioDaBase: {x: 738, y: 740}
+    fimDaBase: {x: 850, y: 748}
+--- !u!114 &9100005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9100001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 352a19a04016ed340a700c7b354871e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProtocoloBiblioteca.Cenario.EsconderAtrasDeEstantes
+  pesDoPaulo: {fileID: 7002}
+  zonas:
+  - traseira:
+    - {x: 312, y: 655}
+    - {x: 377, y: 632}
+    - {x: 477, y: 572}
+    - {x: 790, y: 730}
+    escondidoAte: 40
+    visivelApos: 100
+    margemLateral: 30
+  velocidadeDoFade: 6
 --- !u!1 &9100010
 GameObject:
   m_ObjectHideFlags: 0
@@ -808,6 +931,21 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!4 &9100011
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9100010}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!68 &9100012
 EdgeCollider2D:
   m_ObjectHideFlags: 0
@@ -845,47 +983,37 @@ EdgeCollider2D:
   m_Offset: {x: 0, y: 0}
   m_EdgeRadius: 0
   m_Points:
-  - {x: -9.2051, y: 0.6987}
-  - {x: -5.1026, y: 1.5962}
-  - {x: -4.9103, y: 0.9551}
-  - {x: -2.9872, y: 1.4038}
-  - {x: -2.3462, y: 1.7244}
-  - {x: -2.0256, y: 1.7628}
-  - {x: -1.4487, y: 2.0449}
-  - {x: -0.0769, y: 2.4038}
-  - {x: 0.0256, y: 2.3269}
-  - {x: 0.7949, y: 2.109}
-  - {x: 1.3077, y: 1.9808}
-  - {x: 4.4487, y: 1.0449}
-  - {x: 9.3333, y: 1.25}
-  - {x: 9.3333, y: -2.1218}
-  - {x: 4.7692, y: -4.109}
-  - {x: 2.2692, y: -5.1987}
-  - {x: -1.1282, y: -5.1987}
-  - {x: -2.3462, y: -4.6859}
-  - {x: -4.4615, y: -3.5962}
-  - {x: -6.7692, y: -2.25}
-  - {x: -9.0769, y: -0.4551}
-  - {x: -9.2051, y: 0.6987}
+  - {x: -9.333334, y: 0.40833336}
+  - {x: -5.0166674, y: 1.1433334}
+  - {x: -4.9233336, y: 0.91}
+  - {x: -4.491667, y: 0.8400001}
+  - {x: -2.9400003, y: 1.3766667}
+  - {x: -2.391667, y: 1.6916668}
+  - {x: -1.8666668, y: 1.8433335}
+  - {x: -1.4583335, y: 2.0766668}
+  - {x: -0.058333337, y: 2.4266667}
+  - {x: 0.058333337, y: 2.3566668}
+  - {x: 0.7933334, y: 2.1000001}
+  - {x: 1.3066667, y: 1.9716668}
+  - {x: 4.4333334, y: 1.0383334}
+  - {x: 5.716667, y: 0.6066667}
+  - {x: 5.6933336, y: 0.035}
+  - {x: 7.466667, y: -0.6416667}
+  - {x: 9.333334, y: -0.91}
+  - {x: 9.298334, y: -2.1116667}
+  - {x: 4.76, y: -4.0950003}
+  - {x: 2.2633336, y: -5.1800003}
+  - {x: -1.1316668, y: -5.1800003}
+  - {x: -2.3450003, y: -4.6783338}
+  - {x: -4.445, y: -3.5933335}
+  - {x: -6.7550006, y: -2.24}
+  - {x: -9.053334, y: -0.455}
+  - {x: -9.333334, y: -0.23333335}
+  - {x: -9.333334, y: 0.40833336}
   m_AdjacentStartPoint: {x: 0, y: 0}
   m_AdjacentEndPoint: {x: 0, y: 0}
   m_UseAdjacentStartPoint: 0
   m_UseAdjacentEndPoint: 0
---- !u!4 &9100011
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9100010}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.0, w: 1.0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.0}
 --- !u!1 &9100020
 GameObject:
   m_ObjectHideFlags: 0
@@ -910,7 +1038,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9100020}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.0, w: 1.0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -926,7 +1054,7 @@ Transform:
   - {fileID: 9100125}
   - {fileID: 9100128}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &9100100
 GameObject:
   m_ObjectHideFlags: 0
@@ -952,13 +1080,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9100100}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.0, w: 1.0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 9100020}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.0}
+  m_Father: {fileID: 9100021}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!60 &9100102
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -1005,10 +1133,12 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -8.7949, y: 0.1218}
-      - {x: -7.9872, y: 0.3141}
-      - {x: -7.9231, y: -0.2628}
-      - {x: -8.4872, y: -0.391}
+    - - {x: -8.796667, y: 0.116666675}
+      - {x: -8.341667, y: 0.31500003}
+      - {x: -7.933334, y: 0.14}
+      - {x: -7.9683337, y: -0.2566667}
+      - {x: -8.376667, y: -0.44333336}
+      - {x: -8.773334, y: -0.2566667}
   m_UseDelaunayMesh: 1
 --- !u!1 &9100103
 GameObject:
@@ -1035,13 +1165,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9100103}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.0, w: 1.0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 9100020}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.0}
+  m_Father: {fileID: 9100021}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!60 &9100105
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -1088,10 +1218,11 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -6.9487, y: 0.7628}
-      - {x: -5.0769, y: 1.2244}
-      - {x: -4.8974, y: 0.9423}
-      - {x: -6.7179, y: 0.3013}
+    - - {x: -7.046667, y: 0.6066667}
+      - {x: -6.7200007, y: 0.26833335}
+      - {x: -5.203334, y: 0.72333336}
+      - {x: -5.226667, y: 1.1666667}
+      - {x: -7.046667, y: 0.87500006}
   m_UseDelaunayMesh: 1
 --- !u!1 &9100106
 GameObject:
@@ -1118,13 +1249,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9100106}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.0, w: 1.0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 9100020}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.0}
+  m_Father: {fileID: 9100021}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!60 &9100108
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -1171,13 +1302,17 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -1.5641, y: 0.4808}
-      - {x: 2.6538, y: 0.7628}
-      - {x: 2.7436, y: -0.2628}
-      - {x: 1.8205, y: -0.4936}
-      - {x: 0.1538, y: -1.0321}
-      - {x: -0.9359, y: -1.0321}
-      - {x: -1.5513, y: -0.2628}
+    - - {x: -1.5400002, y: 0.23333335}
+      - {x: -1.5400002, y: -0.44333336}
+      - {x: -0.8633334, y: -0.68833333}
+      - {x: -0.035, y: -1.0150001}
+      - {x: 0.52500004, y: -0.99166673}
+      - {x: 2.3566668, y: -0.42000005}
+      - {x: 2.8350003, y: -0.32666668}
+      - {x: 2.8350003, y: 0.5833334}
+      - {x: 2.3333335, y: 0.6066667}
+      - {x: 1.1666667, y: 0.49}
+      - {x: -0.4666667, y: 0.35000002}
   m_UseDelaunayMesh: 1
 --- !u!1 &9100109
 GameObject:
@@ -1204,13 +1339,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9100109}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.0, w: 1.0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 9100020}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.0}
+  m_Father: {fileID: 9100021}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!60 &9100111
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -1257,10 +1392,11 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 0.7308, y: -0.391}
-      - {x: 1.5641, y: -0.2628}
-      - {x: 1.6667, y: -0.8782}
-      - {x: 0.859, y: -0.9808}
+    - - {x: 0.6766667, y: -0.70000005}
+      - {x: 1.1083333, y: -0.5833334}
+      - {x: 1.5166668, y: -0.72333336}
+      - {x: 1.225, y: -0.8983334}
+      - {x: 0.7583334, y: -0.87500006}
   m_UseDelaunayMesh: 1
 --- !u!1 &9100112
 GameObject:
@@ -1287,13 +1423,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9100112}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.0, w: 1.0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 9100020}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.0}
+  m_Father: {fileID: 9100021}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!60 &9100114
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -1340,15 +1476,14 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -5.5385, y: -0.8013}
-      - {x: -4.3333, y: -0.0064}
-      - {x: -0.2051, y: -1.1603}
-      - {x: -0.2051, y: -3.1474}
-      - {x: -0.9359, y: -3.4038}
-      - {x: -1.8974, y: -3.8013}
-      - {x: -2.3077, y: -3.8782}
-      - {x: -3.2051, y: -3.4679}
-      - {x: -5.5128, y: -2.5705}
+    - - {x: -5.518334, y: -2.3333335}
+      - {x: -2.5666668, y: -3.8500001}
+      - {x: -1.96, y: -3.64}
+      - {x: -0.9333334, y: -3.3833337}
+      - {x: -0.2916667, y: -3.1733336}
+      - {x: -3.7683337, y: -1.4233334}
+      - {x: -4.351667, y: -1.6333334}
+      - {x: -4.9350004, y: -2.1233335}
   m_UseDelaunayMesh: 1
 --- !u!1 &9100115
 GameObject:
@@ -1375,13 +1510,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9100115}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.0, w: 1.0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 9100020}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.0}
+  m_Father: {fileID: 9100021}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!60 &9100117
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -1428,11 +1563,10 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -0.641, y: -3.0192}
-      - {x: 0.5385, y: -2.6346}
-      - {x: 0.5641, y: -3.2115}
-      - {x: -0.4615, y: -3.7885}
-      - {x: -0.6667, y: -3.5705}
+    - - {x: -0.72333336, y: -3.3833337}
+      - {x: -0.116666675, y: -3.7683337}
+      - {x: 0.5833334, y: -3.476667}
+      - {x: 0, y: -3.1500003}
   m_UseDelaunayMesh: 1
 --- !u!1 &9100118
 GameObject:
@@ -1459,13 +1593,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9100118}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.0, w: 1.0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 9100020}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.0}
+  m_Father: {fileID: 9100021}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!60 &9100120
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -1512,13 +1646,14 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 2.4359, y: -1.9936}
-      - {x: 4.5769, y: -1.2885}
-      - {x: 6.1154, y: -1.391}
-      - {x: 6.1154, y: -2.3141}
-      - {x: 5.2821, y: -2.7628}
-      - {x: 3.4872, y: -3.5962}
-      - {x: 2.4615, y: -2.9551}
+    - - {x: 2.4850004, y: -2.5083337}
+      - {x: 2.4850004, y: -3.0800004}
+      - {x: 3.4650002, y: -3.4416668}
+      - {x: 4.6083336, y: -3.3483334}
+      - {x: 5.973334, y: -2.66}
+      - {x: 6.0433335, y: -1.7500001}
+      - {x: 4.666667, y: -2.006667}
+      - {x: 3.5000002, y: -2.275}
   m_UseDelaunayMesh: 1
 --- !u!1 &9100121
 GameObject:
@@ -1545,13 +1680,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9100121}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.0, w: 1.0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 9100020}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.0}
+  m_Father: {fileID: 9100021}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!60 &9100123
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -1598,10 +1733,11 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 4.7436, y: -2.4423}
-      - {x: 5.4103, y: -2.1859}
-      - {x: 5.4359, y: -3.0833}
-      - {x: 4.7949, y: -3.109}
+    - - {x: 4.6433334, y: -2.916667}
+      - {x: 5.0166674, y: -2.7766669}
+      - {x: 5.4250007, y: -2.916667}
+      - {x: 5.1333337, y: -3.126667}
+      - {x: 4.7250004, y: -3.0800004}
   m_UseDelaunayMesh: 1
 --- !u!1 &9100124
 GameObject:
@@ -1628,13 +1764,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9100124}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.0, w: 1.0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 9100020}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.0}
+  m_Father: {fileID: 9100021}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!60 &9100126
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -1681,14 +1817,11 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 5.6667, y: 1.4038}
-      - {x: 6.8205, y: 1.5962}
-      - {x: 9.3333, y: 1.4038}
-      - {x: 9.3333, y: -1.1603}
-      - {x: 8.2308, y: -1.0321}
-      - {x: 7.8462, y: -0.7756}
-      - {x: 6.9487, y: -0.391}
-      - {x: 5.7308, y: -0.0705}
+    - - {x: 5.6933336, y: 0.035}
+      - {x: 7.466667, y: -0.6416667}
+      - {x: 9.333334, y: -0.91}
+      - {x: 9.333334, y: -0.23333335}
+      - {x: 5.716667, y: 0.5833334}
   m_UseDelaunayMesh: 1
 --- !u!1 &9100127
 GameObject:
@@ -1715,13 +1848,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9100127}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.0, w: 1.0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 9100020}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.0}
+  m_Father: {fileID: 9100021}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!60 &9100129
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -1768,11 +1901,11 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 8.2564, y: -1.4167}
-      - {x: 8.7436, y: -1.1603}
-      - {x: 9.1923, y: -1.4167}
-      - {x: 9.1282, y: -1.9295}
-      - {x: 8.359, y: -2.0321}
+    - - {x: 8.166667, y: -0.91}
+      - {x: 9.333334, y: -0.91}
+      - {x: 9.333334, y: -1.8900001}
+      - {x: 8.726667, y: -2.1000001}
+      - {x: 8.201668, y: -1.8900001}
   m_UseDelaunayMesh: 1
 --- !u!1 &9100300
 GameObject:
@@ -1800,13 +1933,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9100300}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.0, w: 1.0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -0.7692, y: 1.891, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!61 &9100302
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1893,13 +2026,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9100500}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.0, w: 1.0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -0.7692, y: 1.7472, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &9100502
 MonoBehaviour:
   m_ObjectHideFlags: 0
