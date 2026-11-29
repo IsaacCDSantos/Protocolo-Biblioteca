@@ -19,7 +19,10 @@ namespace ProtocoloBiblioteca.Dialogos
         private Roteiro roteiro;
         private Conversa conversa;
         private int indice, caracteres, selecao, frameInicio;
-        private float revelados, animacao;
+        private float revelados, animacao, tempoCompleta;
+        // Tempo que a fala completa fica na tela antes de liberar o avanço.
+        private const float EsperaAposFala = 1f;
+        private bool PodeAvancar => tempoCompleta >= EsperaAposFala;
         private Action aoTerminar;
         private Action<int> aoEscolher;
         private string[] escolhas;
@@ -75,9 +78,7 @@ namespace ProtocoloBiblioteca.Dialogos
 
         public void Avancar()
         {
-            if (conversa == null) return;
-            if (corpo.maxVisibleCharacters < caracteres)
-            { corpo.maxVisibleCharacters = caracteres; revelados = caracteres; return; }
+            if (conversa == null || !PodeAvancar) return;
             indice++;
             if (indice < conversa.falas.Length) { MostrarFala(); return; }
             conversa = null;
@@ -101,7 +102,8 @@ namespace ProtocoloBiblioteca.Dialogos
             caracteres = fala.texto.Length;
             revelados = caracteresPorSegundo <= 0f ? caracteres : 0f;
             corpo.maxVisibleCharacters = (int)revelados;
-            rodape.text = "[E] Completar / continuar";
+            rodape.text = "";
+            tempoCompleta = 0f;
             frameInicio = Time.frameCount;
             animacao = 0f;
             balao.sizeDelta = new Vector2(490f, 184f);
@@ -127,8 +129,17 @@ namespace ProtocoloBiblioteca.Dialogos
             }
             if (conversa != null)
             {
-                revelados += Time.unscaledDeltaTime * caracteresPorSegundo;
-                corpo.maxVisibleCharacters = caracteresPorSegundo <= 0f ? caracteres : Mathf.Min(caracteres, (int)revelados);
+                if (corpo.maxVisibleCharacters < caracteres)
+                {
+                    revelados += Time.unscaledDeltaTime * caracteresPorSegundo;
+                    corpo.maxVisibleCharacters = caracteresPorSegundo <= 0f ? caracteres : Mathf.Min(caracteres, (int)revelados);
+                }
+                else if (!PodeAvancar)
+                {
+                    tempoCompleta += Time.unscaledDeltaTime;
+                    if (PodeAvancar) rodape.text = "[E] Continuar";
+                }
+                // O E é consumido mesmo antes da hora, para não disparar outra ação durante a fala.
                 if (Time.frameCount > frameInicio && EntradaDialogo.ConsumirE()) Avancar();
                 return;
             }
