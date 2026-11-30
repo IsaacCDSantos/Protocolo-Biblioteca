@@ -27,7 +27,7 @@ namespace ProtocoloBiblioteca.Puzzles
         public static bool TelaAberta => telasAbertas > 0;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        private static void NovaPartida()
+        public static void NovaPartida()
         {
             restaurados.Clear();
             marcas.Clear();
