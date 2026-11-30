@@ -354,10 +354,10 @@ Fragmentos são ScriptableObjects em `Assets/Dados/Puzzles/` (nome, chave, falas
 | Integrante | GitHub |
 |---|---|
 | **Davi Martins** | [@davimartins7](https://github.com/davimartins7) |
-| **Paulo Afonso** | [@usuario](https://github.com/usuario) |
-| **Davi Lima** | [@usuario](https://github.com/usuario) |
-| **Isaac Coelho** | [@usuario](https://github.com/usuario) |
-| **Ighor Lima** | [@usuario](https://github.com/usuario) |
+| **Paulo Afonso** | [@PauloAfonso12](https://github.com/PauloAfonso12) |
+| **Davi Lima** | [@davilimao](https://github.com/davilimao) |
+| **Isaac Coelho** | [@IsaacCDSantos](https://github.com/IsaacCDSantos) |
+| **Ighor Lima** | [@IghorLimaHB](https://github.com/IghorLimaHB) |
 
 ---
 
