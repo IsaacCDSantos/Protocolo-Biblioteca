@@ -17,6 +17,8 @@ namespace ProtocoloBiblioteca.Puzzles
     {
         private static readonly HashSet<string> restaurados = new HashSet<string>();
         private static readonly HashSet<string> marcas = new HashSet<string>();
+        // Chaves aceitas pelo terminal, na ordem em que os fragmentos foram restaurados.
+        private static readonly List<KeyValuePair<string, string>> chaves = new List<KeyValuePair<string, string>>();
         private static int telasAbertas;
         private static SistemaDialogo sistemaTravado;
 
@@ -31,6 +33,7 @@ namespace ProtocoloBiblioteca.Puzzles
         {
             restaurados.Clear();
             marcas.Clear();
+            chaves.Clear();
             telasAbertas = 0;
             sistemaTravado = null;
             FragmentoRestaurado = null;
@@ -53,6 +56,20 @@ namespace ProtocoloBiblioteca.Puzzles
         // ---------------------------------------------------------------- fragmentos
 
         public static bool Restaurado(string fragmento) => restaurados.Contains(Normalizar(fragmento));
+
+        /// <summary>Quantos fragmentos foram restaurados nesta partida.</summary>
+        public static int TotalRestaurados => restaurados.Count;
+
+        /// <summary>Guarda a chave aceita (o registro de restauração do Arquivo Zero mostra a lista).</summary>
+        public static void RegistrarChave(string fragmento, string chave)
+        {
+            string id = Normalizar(fragmento);
+            if (string.IsNullOrEmpty(id) || restaurados.Contains(id)) return;
+            chaves.Add(new KeyValuePair<string, string>(id, chave ?? ""));
+        }
+
+        /// <summary>(fragmento, chave) na ordem de restauração.</summary>
+        public static IReadOnlyList<KeyValuePair<string, string>> Chaves => chaves;
 
         /// <summary>Marca o fragmento como restaurado e soma 1 em EstadoNarrativo.Fragmentos.</summary>
         public static bool Restaurar(string fragmento)

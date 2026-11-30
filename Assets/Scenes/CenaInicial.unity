@@ -333,7 +333,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eae4ffb29dd905748823068744752bee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TempoDoJogo
-  duracaoRealMinutos: 20
+  duracaoRealMinutos: 30
   horaInicial: 0
   minutoInicial: 0
   horaLimite: 6
@@ -2535,6 +2535,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2022227845}
   - component: {fileID: 2022227846}
+  - component: {fileID: 2022227847}
   m_Layer: 0
   m_Name: "Sa\xEDda principal"
   m_TagString: Untagged
@@ -2573,6 +2574,18 @@ MonoBehaviour:
   rotulo: Tentar abrir
   alcance: 0.85
   terminalBia: 0
+--- !u!114 &2022227847
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2022227844}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ada0688bc0cfde94ebc7ba53ac570022, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProtocoloBiblioteca.Puzzles.SaidaFinal
 --- !u!1001 &237839846434343597
 PrefabInstance:
   m_ObjectHideFlags: 0

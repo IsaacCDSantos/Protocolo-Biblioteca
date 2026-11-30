@@ -48,6 +48,7 @@ namespace ProtocoloBiblioteca.Dialogos
             Fragmentos = 0;
             Objetivo = "Procurar uma saída da biblioteca.";
             ProtocoloBiblioteca.Itens.Inventario.Limpar();
+            ProtocoloBiblioteca.Puzzles.EstadoPuzzles.NovaPartida();
         }
 
         // O sistema de puzzles do grupo pode chamar este método ao restaurar um registro.

@@ -40,5 +40,10 @@ namespace ProtocoloBiblioteca.Puzzles
         [Tooltip("Opcional: marca gravada ao restaurar, para outros sistemas consultarem " +
                  "com EstadoPuzzles.Marcado(\"...\"). Ex.: acervo_liberado")]
         public string marcarAoRestaurar = "";
+
+        [Header("Opção extra (só o fragmento final)")]
+        [Tooltip("Opcional: uma opção a mais aceita no comando, ex.: --purgar. Vazio = nenhuma. " +
+                 "Depois da restauração, TerminalBIA.UsouOpcaoExtra diz se o jogador usou.")]
+        public string opcaoExtra = "";
     }
 }

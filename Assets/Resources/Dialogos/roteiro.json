@@ -104,10 +104,29 @@
       {"personagem":"Paulo","pensamento":true,"texto":"As etiquetas nas lombadas indicam a seção e a posição de cada livro."}
     ]},
     {"id":"acervo_estante_02","falas":[
-      {"personagem":"Paulo","pensamento":true,"texto":"Estante 02. Alguns exemplares ainda têm fichas antigas de empréstimo."}
+      {"personagem":"Paulo","pensamento":true,"texto":"Estante 02. Alguns exemplares ainda têm fichas antigas de empréstimo."},
+      {"personagem":"Paulo","pensamento":true,"texto":"Uma ficha está solta, com o carimbo de hoje: Sistemas Operacionais Modernos, 005.43 TAN."},
+      {"personagem":"Paulo","pensamento":true,"texto":"Embaixo, a lápis: devolvido fora do lugar, perto da janela."}
     ]},
     {"id":"banheiro_espelho","falas":[
       {"personagem":"Paulo","pensamento":true,"texto":"Só a luz de emergência acima da porta ficou acesa."}
+    ]},
+    {"id":"eletrica_quadros","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Quadros de força. A maioria está apagada."},
+      {"personagem":"Paulo","pensamento":true,"texto":"Alguém colou etiquetas novas por cima das antigas. A letra é diferente."}
+    ]},
+    {"id":"eletrica_transformador","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Alta tensão. Melhor ficar do lado de cá da grade."}
+    ]},
+    {"id":"arquivo_relogio","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"O relógio daqui está parado. Os ponteiros marcam a hora em que a energia caiu."}
+    ]},
+    {"id":"arquivo_pc_lateral","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Uma lista de acessos ao Arquivo Zero. O último login foi de L. Moreira, turno da noite."},
+      {"personagem":"Paulo","pensamento":true,"texto":"Laura... deve ser quem deixou aquele aviso sobre a BIA."}
+    ]},
+    {"id":"arquivo_caixas","falas":[
+      {"personagem":"Paulo","pensamento":true,"texto":"Caixas lacradas: backups da BIA, versões 1 a 7. Ela foi reescrita várias vezes."}
     ]}
   ]
 }

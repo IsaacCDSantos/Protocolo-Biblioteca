@@ -555,7 +555,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b88d1770c31644b4cbc3ca22e2a3b5e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Movimento
-  velocidade: 5
+  velocidade: 4
 --- !u!95 &7006
 Animator:
   serializedVersion: 7
@@ -977,6 +977,18 @@ MonoBehaviour:
     prateleira: 5
     campoCorrompido: 1
     parteDaChave: 9X
+  - titulo: Banco de Dados
+    codigo: 005.74 BAN
+    estante: 1
+    prateleira: 6
+    campoCorrompido: 0
+    parteDaChave: M4
+  - titulo: "Intelig\xEAncia Artificial"
+    codigo: 006.3 INT
+    estante: 2
+    prateleira: 1
+    campoCorrompido: 1
+    parteDaChave: R8
   totalEstantes: 2
   totalPrateleiras: 6
   esperaAposErro: 2.5
@@ -1210,7 +1222,19 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'ultima consulta:'
+  m_text: 'ultima consulta:
+
+    005.1 ALG  ->  E01 / P3
+
+    004.6 RED  ->  E02
+    / P2
+
+    511.3 TEO  ->  E02 / P5
+
+    005.74 BAN  ->  E01 / P6
+
+    006.3 INT 
+    ->  E02 / P1'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1237,8 +1261,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 3.6
-  m_fontSizeBase: 3.6
+  m_fontSize: 2.6
+  m_fontSizeBase: 2.6
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18

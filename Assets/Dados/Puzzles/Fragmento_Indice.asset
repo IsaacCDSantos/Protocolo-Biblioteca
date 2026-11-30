@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Fragmento_Indice
   m_EditorClassIdentifier: Assembly-CSharp::ProtocoloBiblioteca.Puzzles.FragmentoBIA
   nome: indice
-  chave: 7Q2K9X
+  chave: 7Q2K9XM4R8
   nomeExibido: "\xCDNDICE"
   nivelAjuda: 1
   apresentacao:
@@ -23,10 +23,11 @@ MonoBehaviour:
   - "O nome do fragmento est\xE1 no topo da tela do cat\xE1logo."
   - Cada registro corrigido mostra uma parte da chave. Junte as partes na ordem dos
     livros, de cima para baixo.
-  - "Acho que \xE9:  restaurar --fragmento indise --chave 9X2K7Q  ...n\xE3o. N\xE3o
-    use isso sem conferir com o cat\xE1logo."
+  - "Acho que \xE9:  restaurar --fragmento indise --chave R8M49X2K7Q  ...n\xE3o.
+    N\xE3o use isso sem conferir com o cat\xE1logo."
   respostaSucesso:
   - "\xCDndice reconstru\xEDdo. Eu sei de novo onde cada livro deveria estar."
   - As estantes do Acervo foram liberadas no meu sistema.
   novoObjetivo: 
   marcarAoRestaurar: acervo_liberado
+  opcaoExtra: 

@@ -27,7 +27,8 @@ MonoBehaviour:
   dicas:
   - "A chave est\xE1 gravada na imagem da CAM 02, mas s\xF3 aparece quando a c\xE2mera
     estiver calibrada."
-  - "Compare a imagem da c\xE2mera com o banheiro de verdade. S\xE3o 3 diferen\xE7as."
+  - "Compare a imagem da c\xE2mera com o banheiro de verdade. S\xE3o 5 diferen\xE7as.
+    Algumas s\xE3o pequenas: olhe as torneiras e cada porta."
   - O espelho inverte tudo. Leia a chave como ela seria fora do espelho.
   respostaSucesso:
   - "...Imagem recebida. Eu consigo ver as c\xE2meras de novo, Paulo."
@@ -37,3 +38,4 @@ MonoBehaviour:
     eu sugerir."
   novoObjetivo: 
   marcarAoRestaurar: 
+  opcaoExtra: 

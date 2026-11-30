@@ -338,11 +338,13 @@ namespace ProtocoloBiblioteca.Puzzles
             destaques = new Image[n];
             for (int i = 0; i < n; i++)
             {
-                float topo = -112f - i * 88f;
+                // Com mais de 3 registros as faixas ficam mais baixas para caber tudo na tela.
+                float passo = n > 3 ? 62f : 88f;
+                float topo = -112f - i * passo;
                 RectTransform faixa = Painel("Registro" + (i + 1), tela, Color.clear);
-                Encaixar(faixa, new Vector2(0f, 1f), Vector2.one, new Vector2(12f, topo - 80f), new Vector2(-12f, topo));
+                Encaixar(faixa, new Vector2(0f, 1f), Vector2.one, new Vector2(12f, topo - (passo - 8f)), new Vector2(-12f, topo));
                 destaques[i] = faixa.GetComponent<Image>();
-                textosRegistros[i] = Texto("Texto", faixa, 20f, FontStyles.Normal, new Color(0.88f, 0.92f, 0.97f));
+                textosRegistros[i] = Texto("Texto", faixa, n > 3 ? 18f : 20f, FontStyles.Normal, new Color(0.88f, 0.92f, 0.97f));
                 Encaixar(textosRegistros[i].rectTransform, Vector2.zero, Vector2.one, new Vector2(12f, 6f), new Vector2(-12f, -6f));
                 textosRegistros[i].alignment = TextAlignmentOptions.Left;
             }

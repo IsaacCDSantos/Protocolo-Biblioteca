@@ -555,7 +555,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b88d1770c31644b4cbc3ca22e2a3b5e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Movimento
-  velocidade: 5
+  velocidade: 4
 --- !u!95 &7006
 Animator:
   serializedVersion: 7
@@ -2122,7 +2122,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ProtocoloBiblioteca.Puzzles.PuzzleCalibracao
   fragmento: {fileID: 11400000, guid: 7728abbd0a748cd459d62be8c8d5b81b, type: 2}
   numeroCamera: 2
-  chiadoPorDiferenca: 0.28
+  chiadoPorDiferenca: 0.18
   painel: {fileID: 1545170843}
   alcancePainel: 0.6
   rotuloPainel: Examinar espelho
@@ -2134,7 +2134,7 @@ MonoBehaviour:
   - {fileID: 1012150514}
   - {fileID: 866545371}
   - {fileID: 1592231957}
-  totalDeDiferencas: 3
+  totalDeDiferencas: 5
   chave: {fileID: 1731608654}
   textoChave: {fileID: 1731608651}
   usarChaveDoFragmento: 1
@@ -2414,7 +2414,7 @@ MonoBehaviour:
   - Fechar cabine
   alcance: 0.6
   estadoInicial: 0
-  estadoGravado: 0
+  estadoGravado: 1
   numeroCamera: 2
 --- !u!4 &1012150515
 Transform:
@@ -3633,7 +3633,7 @@ MonoBehaviour:
   - Fechar torneira
   alcance: 0.55
   estadoInicial: 0
-  estadoGravado: 0
+  estadoGravado: 1
   numeroCamera: 2
 --- !u!4 &1592231958
 Transform:

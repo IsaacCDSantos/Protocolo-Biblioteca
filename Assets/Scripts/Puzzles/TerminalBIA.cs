@@ -81,6 +81,9 @@ namespace ProtocoloBiblioteca.Puzzles
         /// <summary>Frame em que o terminal fechou (para o Esc que fechou o terminal não fechar a câmera junto).</summary>
         public static int UltimoFrameFechado { get; private set; } = -1;
         public FragmentoBIA Fragmento => fragmento;
+        /// <summary>true se a última restauração usou a opção extra do fragmento (ex.: --purgar).</summary>
+        public static bool UsouOpcaoExtra { get; private set; }
+        private bool opcaoExtraDigitada;
 
         private readonly List<string> linhas = new List<string>();
         private readonly Queue<string> fila = new Queue<string>();
@@ -101,7 +104,7 @@ namespace ProtocoloBiblioteca.Puzzles
 #endif
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        private static void Reiniciar() { Atual = null; }
+        private static void Reiniciar() { Atual = null; UsouOpcaoExtra = false; }
 
         // ---------------------------------------------------------------- abrir / fechar
 
@@ -277,6 +280,8 @@ namespace ProtocoloBiblioteca.Puzzles
             { Erro(Detalhado ? erroComandoCompleto : erroComandoReduzido, partes[0]); return; }
 
             string valorFragmento = null, valorChave = null;
+            opcaoExtraDigitada = false;
+            string opExtra = fragmento != null ? EstadoPuzzles.Normalizar(fragmento.opcaoExtra) : "";
             string opFragmento = EstadoPuzzles.Normalizar(opcaoFragmento);
             string opChave = EstadoPuzzles.Normalizar(opcaoChave);
             for (int i = 1; i < partes.Length; i++)
@@ -285,6 +290,7 @@ namespace ProtocoloBiblioteca.Puzzles
                 bool temValor = i + 1 < partes.Length && !partes[i + 1].StartsWith("-");
                 if (parte == opFragmento) valorFragmento = temValor ? partes[++i] : "";
                 else if (parte == opChave) valorChave = temValor ? partes[++i] : "";
+                else if (opExtra.Length > 0 && parte == opExtra) opcaoExtraDigitada = true;
                 else { Erro(Detalhado ? erroOpcaoCompleto : erroOpcaoReduzido, partes[i]); return; }
             }
 
@@ -304,6 +310,8 @@ namespace ProtocoloBiblioteca.Puzzles
 
         private void Restaurar()
         {
+            UsouOpcaoExtra = opcaoExtraDigitada;
+            EstadoPuzzles.RegistrarChave(fragmento.nome, fragmento.chave);
             EstadoPuzzles.Restaurar(fragmento.nome);
             if (!string.IsNullOrEmpty(fragmento.marcarAoRestaurar)) EstadoPuzzles.Marcar(fragmento.marcarAoRestaurar);
             if (!string.IsNullOrEmpty(fragmento.novoObjetivo)) EstadoNarrativo.Objetivo = fragmento.novoObjetivo;

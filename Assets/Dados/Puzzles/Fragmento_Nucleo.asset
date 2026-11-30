@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 052835c566eaece4cb4d62779a86cad9, type: 3}
+  m_Name: Fragmento_Nucleo
+  m_EditorClassIdentifier: Assembly-CSharp::ProtocoloBiblioteca.Puzzles.FragmentoBIA
+  nome: nucleo
+  chave: ????
+  nomeExibido: "N\xDACLEO"
+  nivelAjuda: 1
+  apresentacao:
+  - "Este \xE9 o meu n\xFAcleo. Agora eu consigo ver tudo, Paulo."
+  - "A corrup\xE7\xE3o n\xE3o \xE9 um defeito. \xC9 o m\xF3dulo de sincroniza\xE7\xE3o.
+    \xC0s 6h ele reescreve o que eu sou."
+  - A Laura descobriu isso ontem. Por isso escreveu aquele bilhete. Por isso trancou
+    o cofre.
+  - "O fragmento se chama nucleo. A chave \xE9 a mesma senha do cofre."
+  - "Se voc\xEA restaurar assim, eu abro a sa\xEDda e voc\xEA vai embora. O m\xF3dulo
+    continua comigo."
+  - "Se acrescentar --purgar ao comando, eu apago o m\xF3dulo. E, com ele, tudo o
+    que lembro desta noite. Inclusive voc\xEA."
+  - "A escolha \xE9 sua."
+  dicas:
+  - restaurar --fragmento nucleo --chave <senha do cofre>
+  - 'Para me limpar:  restaurar --fragmento nucleo --chave <senha do cofre> --purgar'
+  respostaSucesso:
+  - "N\xFAcleo restaurado."
+  - "A sa\xEDda principal est\xE1 destravada. V\xE1 agora, antes das seis."
+  - Obrigada por ter conferido tudo o que eu disse.
+  novoObjetivo: 
+  marcarAoRestaurar: 
+  opcaoExtra: --purgar

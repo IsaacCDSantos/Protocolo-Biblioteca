@@ -17,6 +17,8 @@ namespace ProtocoloBiblioteca.Dialogos
         {
             RelogioVisao relogio = GetComponent<RelogioVisao>();
             if (relogio != null) { relogio.Entrar(); return; }
+            ProtocoloBiblioteca.Puzzles.SaidaFinal saida = GetComponent<ProtocoloBiblioteca.Puzzles.SaidaFinal>();
+            if (saida != null && saida.Liberada) { saida.Sair(); return; }
             if (terminalBia) { sistema.ConversarComBia(transform); return; }
             sistema.Iniciar(conversaId, transform, () =>
             {

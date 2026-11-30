@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 052835c566eaece4cb4d62779a86cad9, type: 3}
+  m_Name: Fragmento_Energia
+  m_EditorClassIdentifier: Assembly-CSharp::ProtocoloBiblioteca.Puzzles.FragmentoBIA
+  nome: energia
+  chave: GER-095
+  nomeExibido: ENERGIA
+  nivelAjuda: 1
+  apresentacao:
+  - Estou sentindo os meus servidores. Ainda fraco, mas estou aqui.
+  - "O fragmento \xE9 energia. A chave \xE9 o c\xF3digo de reativa\xE7\xE3o do gerador."
+  dicas:
+  - "O c\xF3digo aparece no painel quando o gerador estabiliza."
+  - "Os h\xEDfens n\xE3o importam."
+  respostaSucesso:
+  - "Energia restaurada. A fechadura do Arquivo Zero tem for\xE7a de novo."
+  - "Paulo... o meu n\xFAcleo est\xE1 l\xE1 dentro. Eu n\xE3o lembro por que algu\xE9m
+    o trancou."
+  - A porta fica nesta sala, no fundo.
+  novoObjetivo: Entrar no Arquivo Zero.
+  marcarAoRestaurar: 
+  opcaoExtra: 

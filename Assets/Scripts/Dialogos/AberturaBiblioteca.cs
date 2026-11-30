@@ -22,6 +22,9 @@ namespace ProtocoloBiblioteca.Dialogos
         private void Awake()
         {
             sistema = GetComponent<SistemaDialogo>();
+            // Chegar na sala principal por uma porta significa que a abertura já aconteceu:
+            // o Paulo não deita de novo nem repete os diálogos iniciais.
+            if (ProtocoloBiblioteca.Transicao.GerenciadorDeTransicao.Ocupado) EstadoNarrativo.Acordou = true;
             if (!EstadoNarrativo.Acordou) sistema.Sequencia = true;
         }
 
@@ -79,6 +82,8 @@ namespace ProtocoloBiblioteca.Dialogos
             Posicionar(posicaoEmPe);
             RestaurarFisica();
             bool terminou = false;
+            // Marca antes da conversa: se a cena for trocada no meio, a abertura não se repete.
+            EstadoNarrativo.Acordou = true;
             if (sistema.Iniciar("abertura", jogador.transform, () => terminou = true))
                 while (!terminou) yield return null;
             EstadoNarrativo.Acordou = true;

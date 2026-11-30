@@ -172,7 +172,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b88d1770c31644b4cbc3ca22e2a3b5e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Movimento
-  velocidade: 5
+  velocidade: 4
 --- !u!95 &5633024692354552838
 Animator:
   serializedVersion: 7
