@@ -6,6 +6,7 @@ using UnityEngine;
 using ProtocoloBiblioteca.Dialogos;
 #if ENABLE_INPUT_SYSTEM && !ENABLE_LEGACY_INPUT_MANAGER
 using UnityEngine.InputSystem;
+using ProtocoloBiblioteca.Efeitos;
 #endif
 
 namespace ProtocoloBiblioteca.Puzzles
@@ -209,6 +210,7 @@ namespace ProtocoloBiblioteca.Puzzles
             if (char.IsControl(c) || c == '<' || c == '>') return;
             if (digitado.Length >= maxCaracteres) return;
             digitado += c;
+            Sons.Tocar(Som.TerminalTecla);
             redesenhar = true;
         }
 
@@ -347,6 +349,7 @@ namespace ProtocoloBiblioteca.Puzzles
 
         private void Erro(string modelo, string valor)
         {
+            Sons.Tocar(Som.TerminalErro);
             foreach (string linha in Formatar(modelo, valor).Split('\n')) AdicionarLinha(Cor(corErro, prefixoErro + linha));
         }
 

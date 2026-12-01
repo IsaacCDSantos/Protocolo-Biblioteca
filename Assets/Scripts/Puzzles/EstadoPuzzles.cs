@@ -5,6 +5,7 @@ using System.Text;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using ProtocoloBiblioteca.Dialogos;
+using ProtocoloBiblioteca.Efeitos;
 
 namespace ProtocoloBiblioteca.Puzzles
 {
@@ -78,6 +79,7 @@ namespace ProtocoloBiblioteca.Puzzles
             if (string.IsNullOrEmpty(id) || !restaurados.Add(id)) return false;
             EstadoNarrativo.DefinirFragmentos(EstadoNarrativo.Fragmentos + 1);
             FragmentoRestaurado?.Invoke(id);
+            Sons.Tocar(Som.FragmentoRestaurado);
             return true;
         }
 
@@ -91,6 +93,7 @@ namespace ProtocoloBiblioteca.Puzzles
 
         public static void Travar()
         {
+            if (telasAbertas == 0) Sons.Tocar(Som.PuzzleAbrir);
             telasAbertas++;
             if (sistemaTravado == null) sistemaTravado = UnityEngine.Object.FindAnyObjectByType<SistemaDialogo>();
             if (sistemaTravado != null) sistemaTravado.Sequencia = true;
@@ -98,8 +101,10 @@ namespace ProtocoloBiblioteca.Puzzles
 
         public static void Soltar()
         {
+            bool tinhaTela = telasAbertas > 0;
             telasAbertas = Mathf.Max(0, telasAbertas - 1);
             if (telasAbertas > 0) return;
+            if (tinhaTela) Sons.Tocar(Som.PuzzleFechar);
             if (sistemaTravado != null) sistemaTravado.Sequencia = false;
             sistemaTravado = null;
         }

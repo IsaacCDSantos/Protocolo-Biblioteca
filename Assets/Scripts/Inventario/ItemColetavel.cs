@@ -1,6 +1,7 @@
 using UnityEngine;
 using ProtocoloBiblioteca.Dialogos;
 using ProtocoloBiblioteca.Transicao;
+using ProtocoloBiblioteca.Efeitos;
 
 namespace ProtocoloBiblioteca.Itens
 {
@@ -73,6 +74,7 @@ namespace ProtocoloBiblioteca.Itens
 
         private void Pegar()
         {
+            Sons.Tocar(Som.PegarItem);
             Inventario.Adicionar(new Item(itemId, nomeItem));
             Inventario.Marcar(ChaveEstado);
             Inventario.MostrarAviso("Você pegou: " + nomeItem + "   <color=#7FD6FF>[I]</color> para ver");

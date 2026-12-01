@@ -5,6 +5,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using ProtocoloBiblioteca.Efeitos;
 
 namespace ProtocoloBiblioteca.Transicao
 {
@@ -176,6 +177,7 @@ namespace ProtocoloBiblioteca.Transicao
         private IEnumerator ExecutarTransicao(string cena, string idPontoDestino)
         {
             Ocupado = true;
+            Sons.Tocar(Som.PortaAbrir);
             EsconderPromptInterno();
 
             Movimento jogadorAtual = FindFirstObjectByType<Movimento>();
