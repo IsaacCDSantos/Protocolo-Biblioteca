@@ -18,7 +18,9 @@ namespace ProtocoloBiblioteca.Efeitos
         PuzzleFechar,
         BotaoHover,
         BotaoClique,
-        AlertaTempo
+        AlertaTempo,
+        RelogioTic,
+        DialogoAvancar
     }
 
     /// <summary>

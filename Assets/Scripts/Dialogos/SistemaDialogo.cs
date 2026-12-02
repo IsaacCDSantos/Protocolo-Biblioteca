@@ -3,6 +3,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using ProtocoloBiblioteca.Transicao;
+using ProtocoloBiblioteca.Efeitos;
 
 namespace ProtocoloBiblioteca.Dialogos
 {
@@ -79,6 +80,7 @@ namespace ProtocoloBiblioteca.Dialogos
         public void Avancar()
         {
             if (conversa == null || !PodeAvancar) return;
+            Sons.Tocar(Som.DialogoAvancar);
             indice++;
             if (indice < conversa.falas.Length) { MostrarFala(); return; }
             conversa = null;
@@ -131,8 +133,11 @@ namespace ProtocoloBiblioteca.Dialogos
             {
                 if (corpo.maxVisibleCharacters < caracteres)
                 {
+                    int antes = corpo.maxVisibleCharacters;
                     revelados += Time.unscaledDeltaTime * caracteresPorSegundo;
                     corpo.maxVisibleCharacters = caracteresPorSegundo <= 0f ? caracteres : Mathf.Min(caracteres, (int)revelados);
+                    if (caracteresPorSegundo > 0f && corpo.maxVisibleCharacters != antes && corpo.maxVisibleCharacters % 3 == 0)
+                    Sons.Tocar(Som.DialogoBlip);
                 }
                 else if (!PodeAvancar)
                 {
