@@ -15,6 +15,38 @@ MonoBehaviour:
   entradas:
   - som: 0
     clips:
-    - {fileID: 8300000, guid: cbaadb88a26288c488e28cca893d86ed, type: 3}
-    volume: 1
-    variacaoDeTom: {x: 0, y: 0}
+    - {fileID: 8300000, guid: 4ffc6327ad704044fa4334d765583d6a, type: 3}
+    volume: 0.206
+    variacaoDeTom: {x: 1, y: 1}
+  - som: 1
+    clips:
+    - {fileID: 8300000, guid: 4ef4eba380775f34ca4127fc4d8a9e5d, type: 3}
+    volume: 0.405
+    variacaoDeTom: {x: 1, y: 1}
+  - som: 6
+    clips:
+    - {fileID: 8300000, guid: d8416a43ca94b1e458763d699f0e7803, type: 3}
+    - {fileID: 8300000, guid: b4a59025552c7df4d8166f8d1f470513, type: 3}
+    - {fileID: 8300000, guid: 0c34c09c17b3fc342a35d98616fc58ec, type: 3}
+    volume: 0.198
+    variacaoDeTom: {x: 1, y: 1}
+  - som: 5
+    clips:
+    - {fileID: 8300000, guid: 70ab4cc35547cf74ca49acfacf3b12de, type: 3}
+    volume: 0.253
+    variacaoDeTom: {x: 1, y: 1}
+  - som: 8
+    clips:
+    - {fileID: 8300000, guid: 581c1bb6ee70974408ff2efc873879f4, type: 3}
+    volume: 0.237
+    variacaoDeTom: {x: 1, y: 1}
+  - som: 9
+    clips:
+    - {fileID: 8300000, guid: 581c1bb6ee70974408ff2efc873879f4, type: 3}
+    volume: 0.214
+    variacaoDeTom: {x: 1, y: 1}
+  - som: 3
+    clips:
+    - {fileID: 8300000, guid: 23ca5d92a30675445bb945ed1a18c8fb, type: 3}
+    volume: 0.218
+    variacaoDeTom: {x: 1, y: 1}
